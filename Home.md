@@ -1,1 +1,5 @@
-Welcome to the BankexWalletIOS wiki!
+* [Architecture]
+* [Environments]
+* [Tests]
+* [Tools]
+* [Workflow]()
