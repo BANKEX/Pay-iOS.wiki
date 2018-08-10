@@ -1,0 +1,1 @@
+The project uses Model-View-Controller (MVC) architecture coupled with a service layer responsible for performing HTTP requests and establishing the connection to the local database.
